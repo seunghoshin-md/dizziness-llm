@@ -219,6 +219,11 @@ def fix_unquoted(text):
 def extract_json(text):
     """Robust JSON extractor with unquoted identifier recovery."""
     text = text.strip()
+    # Remove Qwen 3 thinking blocks
+    text = re.sub(r'<think>.*?</think>', '', text, flags=re.DOTALL)
+    # Also handle unclosed thinking (when output is cut off)
+    text = re.sub(r'<think>.*?(?=\{|$)', '', text, flags=re.DOTALL)
+    text = text.strip()
     text = re.sub(r'^```(?:json)?\s*', '', text, flags=re.MULTILINE)
     text = re.sub(r'\s*```\s*$', '', text, flags=re.MULTILINE)
     
@@ -271,9 +276,12 @@ def main():
     
     with open(out_path, 'w', encoding='utf-8') as fout:
         for i, case in enumerate(cases, 1):
+            # Qwen 3 models default to thinking mode — disable for JSON tasks
+            no_think_suffix = " /no_think" if "qwen3" in args.model.lower() or "qwen-3" in args.model.lower() else ""
+            
             messages = [
                 {"role": "user",
-                 "content": SYSTEM_PROMPT + f"\n\nNow extract from THIS note:\n\nNote: \"{case['note_text']}\"\n\nJSON:"}
+                 "content": SYSTEM_PROMPT + f"\n\nNow extract from THIS note:\n\nNote: \"{case['note_text']}\"\n\nJSON:" + no_think_suffix}
             ]
             try:
                 prompt = tokenizer.apply_chat_template(
