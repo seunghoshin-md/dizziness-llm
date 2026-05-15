@@ -1,0 +1,201 @@
+﻿case_id,note_text
+V001,"65M, 어지럼으로 내원. HPI: 몇 년째 longstanding 어지럼 호소. continuous, daily 지속. multiple triggers 있음, 자세 변화 시 악화. 매일 어지럼 지속. HL(-), Tin 없음. N/V(-). 가족과 함께 내원하여 이렇게 호소함. 환자가 비교적 자세히 표현하며 호소하심. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 환자분이 이렇게 말씀하시며 호소함."
+V002,"40M, 어지럼으로 내원. HPI: 1년 이상 chronic하게 어지럼 호소. 4~5 hr 정도. 특별한 trigger 없이. 발작이 반복적으로 발생. Lt HL 호소, 이명(+) 좌측. N/V(+) 동반. PMHx: DM, HLD. 환자가 비교적 자세히 표현하며 호소하심."
+V003,"41M. CC: dizziness. HPI: acute onset 3 days ago. continuous for 3d. spontaneous onset, aggravated by position. tinn-. neuro(-). N/V(+). PMHx: unremarkable."
+V004,"63M. CC: dizziness. HPI: chronic >6mo duration. ~30 min/episode. spontaneous onset. recurrent. Tin(-). HA(+), photophobia+, phonophobia+. N/V(+). PMHx: unremarkable."
+V005,"25M. CC: dizziness. HPI: longstanding, multiple years. ~5 hours each. unprovoked. recurrent. no HL, tinn-. HA(+), photophobia+, phonophobia+. N/V(+). PMHx: unremarkable."
+V006,"48F, 어지럼으로 내원. HPI: 5 days ago 시작 어지럼 호소. ongoing 24h. no specific trigger 발생. Lt facial numbness, severe HA 동반, severe neck pain. PMHx: A.fib, smoker. 환자분이 이렇게 말씀하시며 호소함. 추가 문진에서 이러한 양상으로 답변하심. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 가족과 함께 내원하여 이렇게 호소함. 환자가 비교적 자세히 표현하며 호소하심. 내원 당일 외래에서 이상과 같이 호소하심."
+V007,32세 남성. 한 달 전부터 어지럼 호소하여 내원함. 30초 정도 지속. 누웠다 일어날 때만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 귀에서 소리는 안 들림. 신경학적 증상은 없음. 구역·구토 없음.
+V008,26세 남성. 몇 주 전부터 어지럼 호소하여 내원함. 약 4~5시간. 아무 때나. 발작이 반복적으로 나타남. 우측 귀가 잘 안 들림. 귀에서 윙윙 소리. 귀가 막힌 느낌. 구역·구토 없음. 특이 기왕력 없음.
+V009,72세 남성. 어제부터 어지럼 호소하여 내원함. 하루 종일. 갑자기 그냥. 잘 들린다고 함. 이명 없음. 구역·구토 동반. 과거력: 고혈압.
+V010,"27M, 어지럼으로 내원. HPI: 6 weeks 전부터 어지럼 호소. duration < 1 min. position change 시 발생만 어지럼, 평소 정상. 발작이 반복적으로 발생. HL 없음, Tin 없음. N/V(+) 동반. PMHx: HTN. 가족과 함께 내원하여 이렇게 호소함. 환자가 비교적 자세히 표현하며 호소하심. 오늘 외래 진료에서 위와 같은 양상이 확인됨."
+V011,"60F, 어지럼으로 내원. HPI: 2 days ago 갑자기 어지럼 호소. persistent 매일. spontaneous onset, 유발 없이. hearing 정상, Tin(-). N/V(+) 동반. PMHx: 특이사항 없음. 환자가 비교적 자세히 표현하며 호소하심. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 추가 문진에서 이러한 양상으로 답변하심. 환자분이 이렇게 말씀하시며 호소함."
+V012,"37F. CC: dizziness. HPI: ongoing for >1 year. ongoing 24h. triggered by visual stim, aggravated by position. chronic, daily. no HL. PMHx: HTN."
+V013,"51F, 어지럼으로 내원. HPI: 5 days ago 시작 어지럼 호소. duration < 1 min. turning in bed 시 유발만 어지럼, 평소 정상. 발작이 반복적으로 발생. HL(-), tinnitus 부인. N/V(-). PMHx: HTN, HLD. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 환자분이 이렇게 말씀하시며 호소함. 추가 문진에서 이러한 양상으로 답변하심. 내원 당일 외래에서 이상과 같이 호소하심."
+V014,"53F. CC: dizziness. HPI: longstanding, multiple years. continuous, daily. multifactorial. chronic, daily. HL(-). neuro(-). PMHx: unremarkable."
+V015,"41M, 어지럼으로 내원. HPI: 약 1 month ago 시작 어지럼 호소. 4~5 hr 정도. 특별한 trigger 없이. 발작이 반복적으로 발생. hearing 정상, 이명(-). 어지럼과 HA(+) 동반, visual aura 선행. 신경학적 증상 없음. N/V(+) 동반. PMHx: 특이사항 없음. 환자가 비교적 자세히 표현하며 호소하심."
+V016,"62M, 어지럼으로 내원. HPI: 약 1 month ago 시작 어지럼 호소. 한 번에 30 seconds 정도. head turn 시 발생만 어지럼, 평소 정상. 발작이 반복적으로 발생. 청력저하 부인, 이명(-), fullness 부인. PMHx: HLD. 오늘 외래 진료에서 위와 같은 양상이 확인됨."
+V017,"27M. CC: dizziness. HPI: subacute onset, 6 weeks ago. ~30 sec/episode. positional only only. recurrent. hearing OK, tinn-, no aural fullness. PMHx: unremarkable."
+V018,"27F, 어지럼으로 내원. HPI: 5 days ago 시작 어지럼 호소. 3 days째 지속. no specific trigger 발생. hearing 정상, Tin(-). N/V(-). 환자분이 이렇게 말씀하시며 호소함. 추가 문진에서 이러한 양상으로 답변하심. 환자가 비교적 자세히 표현하며 호소하심. 내원 당일 외래에서 이상과 같이 호소하심."
+V019,"62M, 어지럼으로 내원. HPI: 2 days ago 갑자기 어지럼 호소. 수일간 ongoing. spontaneous onset, 유발 없이. N/V(+) 동반. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 추가 문진에서 이러한 양상으로 답변하심. 내원 당일 외래에서 이상과 같이 호소하심."
+V020,"64세 남성. 며칠 전부터 어지럼 호소하여 내원함. 계속해서 지속. 특별한 이유 없이. 잘 들린다고 함. 인생 최악의 두통, 심한 후두부 통증 동반. 구역·구토 동반. 과거력: 고지혈증, 고혈압."
+V021,"34M, 어지럼으로 내원. HPI: 1년 이상 chronic하게 어지럼 호소. duration ~20 min. no specific trigger 발생. 발작이 반복적으로 발생. HL(-), tinnitus 부인. 어지럼과 HA(+) 동반, photophobia 호소, phonophobia 동반. N/V(+) 동반. PMHx: HTN. 환자가 비교적 자세히 표현하며 호소하심. 환자분이 이렇게 말씀하시며 호소함. 가족과 함께 내원하여 이렇게 호소함. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 추가 문진에서 이러한 양상으로 답변하심. 내원 당일 외래에서 이상과 같이 호소하심."
+V022,어지럼으로 내원함. 자세히는 모르겠다고 하시며 가끔 어지럽다고 호소하심. 양상은 잘 표현하지 못함. 청각 증상은 잘 모르겠다고 하심.
+V023,58세 여성. 몇 주 전부터 어지럼 호소하여 내원함. 약 20분 정도 지속. 특별한 이유 없이. 발작이 반복적으로 나타남. 우측 귀가 잘 안 들림. 삐 소리 들림. 좌측 이충만감 동반. 신경학적 증상은 없음. 구역·구토 없음. 과거력: 고혈압.
+V024,"36M, 어지럼으로 내원. HPI: 5 days ago 시작 어지럼 호소. duration < 1 min. 자세 변화 시 발생만 어지럼, 평소 정상. 발작이 반복적으로 발생. hearing 정상, tinnitus 부인, fullness 부인. PMHx: HTN. 추가 문진에서 이러한 양상으로 답변하심. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 내원 당일 외래에서 이상과 같이 호소하심."
+V025,"70F, 어지럼으로 내원. HPI: 6 months 이상 지속 어지럼 호소. continuous, daily 지속. mixed positional + visual. 매일 어지럼 지속. HL 없음. 신경학적 증상 없음. 추가 문진에서 이러한 양상으로 답변하심. 환자가 비교적 자세히 표현하며 호소하심. 내원 당일 외래에서 이상과 같이 호소하심. 환자분이 이렇게 말씀하시며 호소함."
+V026,"35세 남성. 한 달 전부터 어지럼 호소하여 내원함. 약 20분 정도 지속. 갑자기 그냥이 있고, 자세 변화 시 더 악화됨. 발작이 반복적으로 나타남. 좌측 청력저하 동반. 삐 소리 들림. 좌측 이충만감 동반. 구역·구토 없음. 과거력: 흡연."
+V027,"73세 남성. 1년 전부터 어지럼 호소하여 내원함. 5~10분 어지럼 발작. 갑자기 그냥이 있고, 자세 변화 시 더 악화됨. 발작이 반복적으로 나타남. 우측 귀가 잘 안 들림. 삐 소리 들림. 좌측 이충만감 동반. 신경학적 증상은 없음. 구역·구토 없음. 과거력: 고혈압."
+V028,50세 여성. 이번 주에 어지럼 호소하여 내원함. 하루 종일. 특별한 이유 없이. 귀에서 소리는 안 들림. 구역·구토 동반. 특이 기왕력 없음.
+V029,75세 남성. 어제부터 어지럼 호소하여 내원함. 하루 종일. 쉬다가도. 청력 변화 없음. 구역·구토 동반. 특이 기왕력 없음.
+V030,어지럼 호소 내원. 양상 표현 어려움. PMHx: 특이사항 없음. 추가 문진 예정. F/U planned.
+V031,"29F. CC: dizziness. HPI: started 4 days ago. duration <1 min. on head turn only. recurrent. Tin(-), no aural fullness."
+V032,"76M, 어지럼으로 내원. HPI: 몇 년째 longstanding 어지럼 호소. ongoing 24h. 마트 등 visual stim 시, 자세 변화 시 악화. 매일 어지럼 지속. hearing 정상. N/V(-). 오늘 외래 진료에서 위와 같은 양상이 확인됨. 가족과 함께 내원하여 이렇게 호소함. 환자가 비교적 자세히 표현하며 호소하심."
+V033,30세 남성. 며칠 전부터 어지럼 호소하여 내원함. 끊임없이 매일. 쉬다가도. 잘 들린다고 함. 이명 없음. 구역·구토 동반. 특이 기왕력 없음.
+V034,78세 남성. 이번 주에 어지럼 호소하여 내원함. 수초간만. 고개 돌릴 때만만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 귀에서 소리는 안 들림. 이충만감 없음. 구역·구토 동반. 특이 기왕력 없음.
+V035,"75F, 어지럼으로 내원. HPI: 2 months ago onset 어지럼 호소. 4~5 hr 정도. spontaneous onset, 유발 없이. 발작이 반복적으로 발생. Rt HL 동반, 이명(+) 좌측. N/V(+) 동반. PMHx: smoker. 추가 문진에서 이러한 양상으로 답변하심. 환자가 비교적 자세히 표현하며 호소하심. 내원 당일 외래에서 이상과 같이 호소하심."
+V036,33세 남성. 갑자기 어제 어지럼 호소하여 내원함. 수초간만. 자세 바꿀 때 발생만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 청력저하 없음. 귀에서 소리는 안 들림. 신경학적 증상은 없음. 구역·구토 없음. 과거력: 고혈압.
+V037,"78F. CC: dizziness. HPI: 8 weeks duration so far. ~30 min/episode. no clear trigger, aggravated by position. recurrent. HL+, tinnitus present, EF+. neuro(-). N/V(-). PMHx: current smoker, HTN."
+V038,"58세 여성. 이번 주에 어지럼 호소하여 내원함. 끊임없이 매일. 갑자기 그냥. 우측 귀가 잘 안 들림. 한쪽 팔 위약, 한쪽 얼굴 저림 동반. 과거력: 흡연, 심방세동, 고혈압."
+V039,"55F. CC: dizziness. HPI: longstanding, multiple years. duration: minutes. unprovoked. recurrent. HA(+), phonophobia+. neuro(-). N/V(+)."
+V040,"25세 여성. 오래 전부터 어지럼 호소하여 내원함. 약 20분 정도 지속. 갑자기 그냥. 발작이 반복적으로 나타남. 청력 변화 없음. 어지럼과 함께 두통 동반, 음공포증, 시각 aura 선행 동반. 구역·구토 동반. 특이 기왕력 없음."
+V041,"30F. CC: dizziness. HPI: started 4 days ago. persistent x3 days. unprovoked. no HL, Tin(-). N/V(+)."
+V042,"60F. CC: dizziness. HPI: onset ~1 month ago, gradual. ~30 sec/episode. triggered by position change only. recurrent. Tin(-). N/V(-)."
+V043,34세 남성. 이번 주에 어지럼 호소하여 내원함. 하루 종일. 쉬다가도. 청력저하 없음. 신경학적 증상은 없음. 구역·구토 없음. 특이 기왕력 없음.
+V044,"58M. CC: dizziness. HPI: onset 2 days ago, persistent. persistent every day. no clear trigger, aggravated by position. no HL, no Tin. neuro(-). N/V(+). PMHx: unremarkable."
+V045,"43세 여성. 6개월 이상 어지럼 호소하여 내원함. 끊임없이 매일. 운전할 때, TV 볼 때이 있고, 자세 변화 시 더 악화됨. 매일 일정 정도 어지러움이 지속됨. 청력저하 없음."
+V046,28세 남성. 6개월 이상 어지럼 호소하여 내원함. 5~10분 어지럼 발작. 갑자기 그냥. 발작이 반복적으로 나타남. 어지럼과 함께 두통 동반 동반. 구역·구토 동반. 특이 기왕력 없음.
+V047,"41M. CC: dizziness. HPI: chronic >6mo duration. persistent every day. triggered by visual stim, aggravated by position. chronic, daily. no HL. neuro(-). N/V(-). PMHx: unremarkable."
+V048,"30F. CC: dizziness. HPI: ongoing for >1 year. 3-4 hr/episode. unprovoked. recurrent. hearing OK. HA(+), phonophobia+. N/V(-). PMHx: unremarkable."
+V049,어지럼으로 내원함. 자세히는 모르겠다고 하시며 가끔 어지럽다고 호소하심. 양상은 잘 표현하지 못함. 청각 증상은 잘 모르겠다고 하심.
+V050,36세 남성. 어제부터 어지럼 호소하여 내원함. 수초간만. 누웠다 일어날 때만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 청력 변화 없음. 귀에서 소리는 안 들림. 이충만감 없음. 신경학적 증상은 없음. 과거력: 고혈압.
+V051,"31F, 어지럼으로 내원. HPI: 3 days ago 어제부터 어지럼 호소. duration < 1 min. position change 시 발생만 어지럼, 평소 정상. 발작이 반복적으로 발생. hearing 정상, Tin(-), EF 없음. 신경학적 증상 없음. N/V(+) 동반. PMHx: DM. 환자가 비교적 자세히 표현하며 호소하심. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 가족과 함께 내원하여 이렇게 호소함."
+V052,"75M. CC: dizziness. HPI: acute onset 3 days ago. continuous, daily. spontaneous onset. dysarthria+, thunderclap HA, severe occipital pain. N/V(+). PMHx: prior CVA, HTN, HLD."
+V053,"50M. CC: dizziness. HPI: 8 weeks duration so far. duration <1 min. positional only only. recurrent. no HL, no Tin."
+V054,"62M, 어지럼으로 내원. HPI: 5 days ago 시작 어지럼 호소. ~30 sec 지속. head turn 시 발생만 어지럼, 평소 정상. 발작이 반복적으로 발생. hearing 정상, EF(-). N/V(-). PMHx: 특이사항 없음. 환자가 비교적 자세히 표현하며 호소하심."
+V055,53세 남성. 며칠 전부터 어지럼 호소하여 내원함. 수초간만. 누우려 할 때마다만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 잘 들린다고 함. 귀에서 소리는 안 들림. 귀막힘 없음. 구역·구토 동반.
+V056,"26M. CC: dizziness. HPI: subacute onset, 6 weeks ago. 5-15 min episodes. spontaneous onset. recurrent. hearing decreased, ringing+, Full(+). neuro(-). N/V(+)."
+V057,"51F. CC: dizziness. HPI: started 4 days ago. brief, seconds only. on head turn only. recurrent. Tin(-), no aural fullness. N/V(-). PMHx: unremarkable."
+V058,"63M. CC: dizziness. HPI: 8 weeks duration so far. ~30 sec/episode. positional only only. recurrent. HL(-), no Tin, Full(-). neuro(-). N/V(-). PMHx: HLD."
+V059,"65F, 어지럼으로 내원. HPI: 5 days ago 시작 어지럼 호소. ongoing 24h. spontaneous onset, 유발 없이. 청력저하 부인, Tin(-). N/V(+) 동반. PMHx: HTN. 내원 당일 외래에서 이상과 같이 호소하심. 가족과 함께 내원하여 이렇게 호소함. 추가 문진에서 이러한 양상으로 답변하심. 오늘 외래 진료에서 위와 같은 양상이 확인됨."
+V060,"31M, 어지럼으로 내원. HPI: 6 months 이상 지속 어지럼 호소. ongoing 24h. visual stim 시 악화, 자세 변화 시 악화. 매일 어지럼 지속. PMHx: DM. 가족과 함께 내원하여 이렇게 호소함. 오늘 외래 진료에서 위와 같은 양상이 확인됨."
+V061,"45세 여성. 수년 전부터 어지럼 호소하여 내원함. 한 번에 3시간 정도 지속. 갑자기 그냥이 있고, 자세 변화 시 더 악화됨. 발작이 반복적으로 나타남. 청력저하 호소함. 삐 소리 들림. 좌측 이충만감 동반. 신경학적 증상은 없음. 구역·구토 없음. 과거력: 당뇨."
+V062,"58M, 어지럼으로 내원. HPI: 3 days ago 어제부터 어지럼 호소. 3 days째 지속. no specific trigger 발생. 청력저하 부인, Tin(-). 신경학적 증상 없음. N/V(+) 동반. PMHx: HTN. 내원 당일 외래에서 이상과 같이 호소하심. 환자분이 이렇게 말씀하시며 호소함. 환자가 비교적 자세히 표현하며 호소하심."
+V063,"29F. CC: dizziness. HPI: acute onset 3 days ago. duration: days, ongoing. unprovoked. HL(-), Tin(-). neuro(-). N/V(+)."
+V064,"46F, 어지럼으로 내원. HPI: 6 months 이상 지속 어지럼 호소. duration: hours. spontaneous onset, 유발 없이, 자세 변화 시 악화. 발작이 반복적으로 발생. HL 없음. 어지럼과 photophobia 호소, phonophobia 동반, visual aura 선행. N/V(+) 동반. PMHx: 특이사항 없음. 추가 문진에서 이러한 양상으로 답변하심. 환자가 비교적 자세히 표현하며 호소하심. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 환자분이 이렇게 말씀하시며 호소함. 가족과 함께 내원하여 이렇게 호소함. 내원 당일 외래에서 이상과 같이 호소하심."
+V065,"44세 남성. 몇 년째 어지럼 호소하여 내원함. 끊임없이 매일. 복잡한 곳에서이 있고, 자세 변화 시 더 악화됨. 매일 일정 정도 어지러움이 지속됨. 신경학적 증상은 없음."
+V066,42세 여성. 수년 전부터 어지럼 호소하여 내원함. 약 4~5시간. 갑자기 그냥. 발작이 반복적으로 나타남. 청력저하 호소함. 귀에서 윙윙 소리. 신경학적 증상은 없음. 구역·구토 동반. 특이 기왕력 없음.
+V067,"68F, 어지럼으로 내원. HPI: 5 days ago 시작 어지럼 호소. ~30 sec 지속. position change 시 발생만 어지럼, 평소 정상. 발작이 반복적으로 발생. HL 없음, Tin(-), EF(-). N/V(-). PMHx: HLD. 환자분이 이렇게 말씀하시며 호소함. 가족과 함께 내원하여 이렇게 호소함."
+V068,"CC: dizz. HPI: vague, insufficient detail. Pt unable to characterize. PMHx: unremarkable."
+V069,"49M, 어지럼으로 내원. HPI: 며칠 전 sudden onset 어지럼 호소. continuous, daily 지속. spontaneous onset, 유발 없이. severe HA 동반, severe neck pain. N/V(+) 동반. PMHx: prior CVA, smoker, DM. 내원 당일 외래에서 이상과 같이 호소하심. 추가 문진에서 이러한 양상으로 답변하심. 환자분이 이렇게 말씀하시며 호소함. 환자가 비교적 자세히 표현하며 호소하심. 가족과 함께 내원하여 이렇게 호소함. 오늘 외래 진료에서 위와 같은 양상이 확인됨."
+V070,어지럼 호소 내원. 양상 표현 어려움. PMHx: 특이사항 없음. 추가 문진 예정. Vital signs stable. 가족과 함께 내원하여 이렇게 호소함.
+V071,"71F, 어지럼으로 내원. HPI: 3 days ago 어제부터 어지럼 호소. persistent 매일. no specific trigger 발생. hearing 정상. N/V(-). 환자가 비교적 자세히 표현하며 호소하심. 환자분이 이렇게 말씀하시며 호소함. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 추가 문진에서 이러한 양상으로 답변하심."
+V072,60세 여성. 3일 전부터 어지럼 호소하여 내원함. 잠깐 잠깐씩. 누우려 할 때마다만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 청력 변화 없음. 귀막힘 없음. 구역·구토 동반.
+V073,40세 여성. 몇 주 전부터 어지럼 호소하여 내원함. 한 번에 1분 이내. 누우려 할 때마다만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 잘 들린다고 함. 귀에서 소리는 안 들림. 신경학적 증상은 없음. 구역·구토 없음. 특이 기왕력 없음.
+V074,"61세 여성. 오래 전부터 어지럼 호소하여 내원함. 항상 어지러움. 복잡한 곳에서이 있고, 자세 변화 시 더 악화됨. 매일 일정 정도 어지러움이 지속됨. 귀에서 소리는 안 들림. 구역·구토 없음."
+V075,"26F. CC: dizziness. HPI: longstanding, multiple years. 5-15 min episodes. no clear trigger. recurrent. HA(+). N/V(+)."
+V076,"26M. CC: dizziness. HPI: 8 weeks duration so far. duration <1 min. on head turn only. recurrent. hearing OK, no Tin, no aural fullness. N/V(-). PMHx: DM."
+V077,"44세 남성. 1년 전부터 어지럼 호소하여 내원함. 약 20분 정도 지속. 쉬다가도. 발작이 반복적으로 나타남. 잘 들린다고 함. 귀에서 소리는 안 들림. 어지럼과 함께 두통 동반, 광공포증 호소, 시각 aura 선행 동반. 구역·구토 동반."
+V078,"78세 남성. 갑자기 어제 어지럼 호소하여 내원함. 계속해서 지속. 아무 때나. 발음이 어눌, 삼키기 어려움 동반. 구역·구토 동반. 과거력: 고혈압, 뇌경색 병력, 흡연, 당뇨."
+V079,"28M, 어지럼으로 내원. HPI: 며칠 전 sudden onset 어지럼 호소. 한 번에 30 seconds 정도. head turn 시 발생만 어지럼, 평소 정상. 발작이 반복적으로 발생. 청력저하 부인, Tin 없음, EF(-). N/V(+) 동반. PMHx: HTN, DM. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 내원 당일 외래에서 이상과 같이 호소하심."
+V080,26세 남성. 어제부터 어지럼 호소하여 내원함. 하루 종일. 쉬다가도. 신경학적 증상은 없음. 구역·구토 동반. 특이 기왕력 없음.
+V081,"60M. CC: dizziness. HPI: longstanding, multiple years. 5-15 min episodes. spontaneous onset. recurrent. HA(+), visual aura+. neuro(-). N/V(-). PMHx: DM."
+V082,"29F. CC: dizziness. HPI: sudden onset yesterday. duration <1 min. triggered by position change only. recurrent. HL(-), tinn-, EF-. neuro(-). N/V(-)."
+V083,59세 여성. 수년 전부터 어지럼 호소하여 내원함. 한 번에 3시간 정도 지속. 쉬다가도. 발작이 반복적으로 나타남. 우측 귀가 잘 안 들림. 귀에서 윙윙 소리. 구역·구토 동반.
+V084,"68F, 어지럼으로 내원. HPI: 약 1 month ago 시작 어지럼 호소. duration < 1 min. 자세 변화 시 발생만 어지럼, 평소 정상. 발작이 반복적으로 발생. Tin(-). 신경학적 증상 없음. N/V(-). PMHx: DM, HLD. 내원 당일 외래에서 이상과 같이 호소하심."
+V085,28세 여성. 6개월 이상 어지럼 호소하여 내원함. 항상 어지러움. 자세 변화와 시각자극 모두에서. 매일 일정 정도 어지러움이 지속됨. 청력 변화 없음. 신경학적 증상은 없음. 구역·구토 없음. 과거력: 고혈압.
+V086,"76F. CC: dizziness. HPI: 8 weeks duration so far. ~30 min/episode. spontaneous onset. recurrent. Rt-sided HL, Tin(+). N/V(-). PMHx: current smoker, HTN."
+V087,"45F, 어지럼으로 내원. HPI: 6 weeks 전부터 어지럼 호소. duration: hours. spontaneous onset, 유발 없이. 발작이 반복적으로 발생. HL 없음. 어지럼과 HA(+) 동반, photophobia 호소. 신경학적 증상 없음. N/V(+) 동반. PMHx: DM. 내원 당일 외래에서 이상과 같이 호소하심. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 환자가 비교적 자세히 표현하며 호소하심. 환자분이 이렇게 말씀하시며 호소함."
+V088,"75M, 어지럼으로 내원. HPI: 1년 이상 chronic하게 어지럼 호소. duration: hours. spontaneous onset, 유발 없이, 자세 변화 시 악화. 발작이 반복적으로 발생. Rt HL 동반, Lt 이명 동반, Lt aural fullness 동반. 신경학적 증상 없음. N/V(-). PMHx: HLD, smoker. 추가 문진에서 이러한 양상으로 답변하심. 가족과 함께 내원하여 이렇게 호소함. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 환자분이 이렇게 말씀하시며 호소함. 내원 당일 외래에서 이상과 같이 호소하심."
+V089,"59F, 어지럼으로 내원. HPI: 약 1 month ago 시작 어지럼 호소. 한 번에 30 seconds 정도. head turn 시 발생만 어지럼, 평소 정상. 발작이 반복적으로 발생. 청력저하 부인, Tin 없음, fullness 부인. N/V(+) 동반. PMHx: DM, HTN. 환자분이 이렇게 말씀하시며 호소함. 오늘 외래 진료에서 위와 같은 양상이 확인됨."
+V090,56세 남성. 이번 주에 어지럼 호소하여 내원함. 항상 어지러움. 갑자기 그냥. 청력 변화 없음. 이명 없음. 구역·구토 없음.
+V091,58F. CC: dizziness. HPI: sudden onset yesterday. ~30 sec/episode. triggered by position change only. recurrent. no HL.
+V092,65세 남성. 갑자기 어제 어지럼 호소하여 내원함. 한 번에 1분 이내. 누우려 할 때마다만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 청력 변화 없음. 과거력: 고혈압.
+V093,76세 남성. 1년 전부터 어지럼 호소하여 내원함. 한 번에 3시간 정도 지속. 아무 때나. 발작이 반복적으로 나타남. 우측 귀가 잘 안 들림. 삐 소리 들림. 구역·구토 동반. 특이 기왕력 없음.
+V094,"61F, 어지럼으로 내원. HPI: 약 1 month ago 시작 어지럼 호소. ~30 sec 지속. position change 시 발생만 어지럼, 평소 정상. 발작이 반복적으로 발생. hearing 정상. PMHx: 특이사항 없음. 추가 문진에서 이러한 양상으로 답변하심. 가족과 함께 내원하여 이렇게 호소함."
+V095,"40M, 어지럼으로 내원. HPI: 몇 년째 longstanding 어지럼 호소. duration: hours. spontaneous onset, 유발 없이, 자세 변화 시 악화. 발작이 반복적으로 발생. Lt HL 호소, Rt tinnitus 동반, fullness 동반. N/V(+) 동반. PMHx: HTN. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 가족과 함께 내원하여 이렇게 호소함. 환자분이 이렇게 말씀하시며 호소함. 내원 당일 외래에서 이상과 같이 호소하심. 추가 문진에서 이러한 양상으로 답변하심. 환자가 비교적 자세히 표현하며 호소하심."
+V096,40세 여성. 오늘 아침부터 어지럼 호소하여 내원함. 수초간만. 고개 돌릴 때만만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 청력저하 없음. 이명 없음. 신경학적 증상은 없음. 구역·구토 없음.
+V097,"CC: dizz. HPI: vague, insufficient detail. Pt unable to characterize. PMHx: unremarkable."
+V098,"47세 남성. 이번 주에 어지럼 호소하여 내원함. 끊임없이 매일. 특별한 이유 없이. 잘 들린다고 함. 인생 최악의 두통, 심한 후두부 통증 동반. 과거력: 고혈압, 심방세동."
+V099,"50F, 어지럼으로 내원. HPI: 몇 년째 longstanding 어지럼 호소. duration: hours. 특별한 trigger 없이. 발작이 반복적으로 발생. HL(-), Tin 없음. 어지럼과 HA(+) 동반. N/V(-). PMHx: 특이사항 없음. 환자분이 이렇게 말씀하시며 호소함. 가족과 함께 내원하여 이렇게 호소함. 오늘 외래 진료에서 위와 같은 양상이 확인됨."
+V100,"75M, 어지럼으로 내원. HPI: 5 days ago 시작 어지럼 호소. duration < 1 min. turning in bed 시 유발만 어지럼, 평소 정상. 발작이 반복적으로 발생. hearing 정상, Tin 없음, EF 없음. 신경학적 증상 없음. N/V(+) 동반. PMHx: HTN, DM. 가족과 함께 내원하여 이렇게 호소함. 추가 문진에서 이러한 양상으로 답변하심. 환자가 비교적 자세히 표현하며 호소하심."
+V101,54세 여성. 며칠 전부터 어지럼 호소하여 내원함. 잠깐 잠깐씩. 누우려 할 때마다만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 청력저하 없음. 과거력: 고지혈증.
+V102,"36F. CC: dizziness. HPI: 8 weeks duration so far. duration <1 min. on head turn only. recurrent. hearing OK, tinn-, Full(-). N/V(+). PMHx: unremarkable."
+V103,"71F, 어지럼으로 내원. HPI: 2 days ago 갑자기 어지럼 호소. 수일간 ongoing. 특별한 trigger 없이, 자세 변화 시 악화. HL 없음, Tin(-). N/V(+) 동반. 환자분이 이렇게 말씀하시며 호소함."
+V104,"69세 여성. 6개월 이상 어지럼 호소하여 내원함. 한 번 어지러우면 30분 정도. 쉬다가도. 발작이 반복적으로 나타남. 잘 들린다고 함. 어지럼과 함께 두통 동반, 시각 aura 선행 동반. 신경학적 증상은 없음. 구역·구토 동반. 과거력: 고혈압."
+V105,"60세 여성. 1년 전부터 어지럼 호소하여 내원함. 항상 어지러움. 운전할 때, TV 볼 때이 있고, 자세 변화 시 더 악화됨. 매일 일정 정도 어지러움이 지속됨. 청력 변화 없음. 귀에서 소리는 안 들림. 신경학적 증상은 없음. 특이 기왕력 없음."
+V106,"56세 여성. 약 6주 전부터 어지럼 호소하여 내원함. 수초간만. 자세 바꿀 때 발생만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 귀에서 소리는 안 들림. 신경학적 증상은 없음. 구역·구토 없음. 과거력: 고지혈증, 당뇨."
+V107,"39M. CC: dizziness. HPI: chronic >6mo duration. ~5 hours each. spontaneous onset. recurrent. Rt-sided HL, Tin(+), Full(+). N/V(+)."
+V108,26세 여성. 이번 주에 어지럼 호소하여 내원함. 수초간만. 누웠다 일어날 때만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 청력 변화 없음. 이명 없음. 신경학적 증상은 없음. 구역·구토 동반.
+V109,"34M. CC: dizziness. HPI: onset 2 days ago, persistent. ~30 sec/episode. on head turn only. recurrent. N/V(-). PMHx: HLD, HTN."
+V110,"37세 남성. 수년 전부터 어지럼 호소하여 내원함. 약 20분 정도 지속. 쉬다가도이 있고, 자세 변화 시 더 악화됨. 발작이 반복적으로 나타남. 청력저하 호소함. 이명 동반. 좌측 이충만감 동반. 구역·구토 동반. 과거력: 고지혈증, 당뇨."
+V111,"68F. CC: dizziness. HPI: onset 2 days ago, persistent. persistent x3 days. no clear trigger, aggravated by position. hearing OK. neuro(-). N/V(+). PMHx: HTN."
+V112,44세 여성. 어제부터 어지럼 호소하여 내원함. 30초 정도 지속. 누웠다 일어날 때만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 이명 없음. 이충만감 없음. 구역·구토 동반.
+V113,"39세 남성. 몇 년째 어지럼 호소하여 내원함. 수시간 지속. 특별한 이유 없이이 있고, 자세 변화 시 더 악화됨. 발작이 반복적으로 나타남. 청력저하 호소함. 삐 소리 들림. 귀가 막힌 느낌. 신경학적 증상은 없음. 구역·구토 동반. 과거력: 흡연."
+V114,"59F, 어지럼으로 내원. HPI: 약 1 month ago 시작 어지럼 호소. 5~15 min episodes. 특별한 trigger 없이. 발작이 반복적으로 발생. hearing 정상. 어지럼과 HA(+) 동반, visual aura 선행. N/V(+) 동반. PMHx: 특이사항 없음. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 내원 당일 외래에서 이상과 같이 호소하심. 환자가 비교적 자세히 표현하며 호소하심."
+V115,"47M. CC: dizziness. HPI: chronic >6mo duration. duration: minutes. spontaneous onset, aggravated by position. recurrent. hearing OK, tinn-. HA(+), photophobia+, phonophobia+. N/V(+). PMHx: unremarkable."
+V116,"41M, 어지럼으로 내원. HPI: 3 days ago 어제부터 어지럼 호소. continuous, daily 지속. no specific trigger 발생, 자세 변화 시 악화. HL(-), tinnitus 부인. N/V(+) 동반. PMHx: DM. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 환자분이 이렇게 말씀하시며 호소함. 내원 당일 외래에서 이상과 같이 호소하심. 환자가 비교적 자세히 표현하며 호소하심. 추가 문진에서 이러한 양상으로 답변하심."
+V117,"64세 남성. 1년 전부터 어지럼 호소하여 내원함. 5~10분 어지럼 발작. 특별한 이유 없이. 발작이 반복적으로 나타남. 잘 들린다고 함. 귀에서 소리는 안 들림. 어지럼과 함께 두통 동반, 광공포증 호소, 시각 aura 선행 동반. 구역·구토 동반."
+V118,"48세 여성. 어제부터 어지럼 호소하여 내원함. 하루 종일. 특별한 이유 없이이 있고, 자세 변화 시 더 악화됨. 청력 변화 없음. 구역·구토 동반. 과거력: 당뇨."
+V119,"41F, 어지럼으로 내원. HPI: 2 days ago 갑자기 어지럼 호소. persistent for days. no specific trigger 발생. HL 없음, 이명(-). N/V(+) 동반. PMHx: HTN. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 가족과 함께 내원하여 이렇게 호소함. 내원 당일 외래에서 이상과 같이 호소하심. 환자분이 이렇게 말씀하시며 호소함. 환자가 비교적 자세히 표현하며 호소하심."
+V120,"73세 여성. 오래 전부터 어지럼 호소하여 내원함. 끊임없이 매일. 자세 변화와 시각자극 모두에서이 있고, 자세 변화 시 더 악화됨. 매일 일정 정도 어지러움이 지속됨. 청력저하 없음. 이명 없음. 과거력: 고혈압."
+V121,"69M. CC: dizziness. HPI: ongoing for >1 year. 5-15 min episodes. unprovoked. recurrent. no HL. HA(+), photophobia+, phonophobia+, visual aura+. neuro(-). N/V(+)."
+V122,"64F. CC: dizziness. HPI: longstanding, multiple years. 3-4 hr/episode. spontaneous onset. recurrent. photophobia+, phonophobia+. N/V(-)."
+V123,"78F. CC: dizziness. HPI: longstanding, multiple years. persistent every day. on visual motion, aggravated by position. chronic, daily. HL(-), Tin(-). neuro(-). PMHx: unremarkable."
+V124,"53F. CC: dizziness. HPI: chronic >6mo duration. ongoing 24h. triggered by visual stim. chronic, daily. no Tin. neuro(-)."
+V125,"41M, 어지럼으로 내원. HPI: 5 days ago 시작 어지럼 호소. duration < 1 min. turning in bed 시 유발만 어지럼, 평소 정상. 발작이 반복적으로 발생. 청력저하 부인, Tin(-), EF(-). N/V(+) 동반. PMHx: HLD. 환자분이 이렇게 말씀하시며 호소함. 가족과 함께 내원하여 이렇게 호소함."
+V126,"66F. CC: dizziness. HPI: acute onset 3 days ago. continuous, daily. no clear trigger. hearing OK. N/V(+). PMHx: unremarkable."
+V127,"67F, 어지럼으로 내원. HPI: 몇 년째 longstanding 어지럼 호소. continuous, daily 지속. mixed positional + visual, 자세 변화 시 악화. 매일 어지럼 지속. tinnitus 부인. 신경학적 증상 없음. PMHx: HTN. 환자분이 이렇게 말씀하시며 호소함. 추가 문진에서 이러한 양상으로 답변하심. 가족과 함께 내원하여 이렇게 호소함. 환자가 비교적 자세히 표현하며 호소하심. 내원 당일 외래에서 이상과 같이 호소하심. 오늘 외래 진료에서 위와 같은 양상이 확인됨."
+V128,"25M. CC: dizziness. HPI: chronic >6mo duration. 5-15 min episodes. no clear trigger. recurrent. HL+, tinnitus present, fullness+. N/V(+). PMHx: current smoker, HTN."
+V129,"68F, 어지럼으로 내원. HPI: 2 months ago onset 어지럼 호소. 한 번에 30 min 지속. spontaneous onset, 유발 없이. 발작이 반복적으로 발생. HL(-), Tin 없음. 어지럼과 HA(+) 동반, photophobia 호소, visual aura 선행. 신경학적 증상 없음. N/V(+) 동반. PMHx: 특이사항 없음. 추가 문진에서 이러한 양상으로 답변하심. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 내원 당일 외래에서 이상과 같이 호소하심. 환자분이 이렇게 말씀하시며 호소함."
+V130,"52세 남성. 한 달 전부터 어지럼 호소하여 내원함. 수시간 지속. 특별한 이유 없이. 발작이 반복적으로 나타남. 청력 변화 없음. 이명 없음. 어지럼과 함께 두통 동반, 광공포증 호소, 음공포증, 시각 aura 선행 동반. 구역·구토 없음. 과거력: 고혈압."
+V131,"63F, 어지럼으로 내원. HPI: 약 1 month ago 시작 어지럼 호소. duration: hours. spontaneous onset, 유발 없이, 자세 변화 시 악화. 발작이 반복적으로 발생. 좌측 hearing loss, Rt tinnitus 동반, fullness 동반. N/V(+) 동반. PMHx: HLD. 가족과 함께 내원하여 이렇게 호소함. 내원 당일 외래에서 이상과 같이 호소하심. 추가 문진에서 이러한 양상으로 답변하심. 환자가 비교적 자세히 표현하며 호소하심. 환자분이 이렇게 말씀하시며 호소함. 오늘 외래 진료에서 위와 같은 양상이 확인됨."
+V132,51세 남성. 갑자기 어제 어지럼 호소하여 내원함. 3일째 어지럼 지속. 특별한 이유 없이. 청력 변화 없음. 이명 없음. 구역·구토 동반.
+V133,"26F, 어지럼으로 내원. HPI: 5 days ago 시작 어지럼 호소. 수일간 ongoing. 특별한 trigger 없이. hearing 정상, tinnitus 부인. N/V(+) 동반. PMHx: HTN. 추가 문진에서 이러한 양상으로 답변하심. 환자가 비교적 자세히 표현하며 호소하심. 가족과 함께 내원하여 이렇게 호소함. 내원 당일 외래에서 이상과 같이 호소하심."
+V134,"43M. CC: dizziness. HPI: longstanding, multiple years. ongoing 24h. crowd-triggered. chronic, daily. neuro(-). PMHx: HTN."
+V135,"47F. CC: dizziness. HPI: longstanding, multiple years. ~5 hours each. spontaneous onset, aggravated by position. recurrent. Lt HL(+), tinnitus present, Full(+). N/V(+). PMHx: HLD."
+V136,"64M, 어지럼으로 내원. HPI: 며칠 전 sudden onset 어지럼 호소. ~30 sec 지속. head turn 시 발생만 어지럼, 평소 정상. 발작이 반복적으로 발생. fullness 부인. N/V(-). PMHx: HLD, DM. 추가 문진에서 이러한 양상으로 답변하심. 가족과 함께 내원하여 이렇게 호소함. 내원 당일 외래에서 이상과 같이 호소하심."
+V137,"78F. CC: dizziness. HPI: sudden onset yesterday. persistent x3 days. spontaneous onset. hearing OK, no Tin. N/V(-)."
+V138,"32F, 어지럼으로 내원. HPI: 몇 년째 longstanding 어지럼 호소. duration ~20 min. no specific trigger 발생. 발작이 반복적으로 발생. hearing 정상. 어지럼과 HA(+) 동반, visual aura 선행. N/V(+) 동반. 가족과 함께 내원하여 이렇게 호소함. 환자가 비교적 자세히 표현하며 호소하심. 내원 당일 외래에서 이상과 같이 호소하심. 환자분이 이렇게 말씀하시며 호소함. 추가 문진에서 이러한 양상으로 답변하심."
+V139,"31M, 어지럼으로 내원. HPI: 1년 이상 chronic하게 어지럼 호소. ~3 hr/episode 지속. spontaneous onset, 유발 없이. 발작이 반복적으로 발생. Lt HL 호소, Rt tinnitus 동반, Rt EF 호소. N/V(+) 동반. PMHx: DM. 가족과 함께 내원하여 이렇게 호소함. 환자분이 이렇게 말씀하시며 호소함. 추가 문진에서 이러한 양상으로 답변하심. 내원 당일 외래에서 이상과 같이 호소하심. 환자가 비교적 자세히 표현하며 호소하심."
+V140,"46세 여성. 1년 전부터 어지럼 호소하여 내원함. 끊임없이 매일. 여러 상황에서이 있고, 자세 변화 시 더 악화됨. 매일 일정 정도 어지러움이 지속됨. 청력저하 없음. 신경학적 증상은 없음. 구역·구토 없음. 특이 기왕력 없음."
+V141,"63F. CC: dizziness. HPI: longstanding, multiple years. continuous, daily. triggered by visual stim. chronic, daily. no HL. PMHx: unremarkable."
+V142,"31F. CC: dizziness. HPI: ongoing for >1 year. duration: hours. spontaneous onset. recurrent. Lt HL(+), Tin(+), fullness+. neuro(-). N/V(+). PMHx: HLD, current smoker."
+V143,"70세 남성. 오늘 아침부터 어지럼 호소하여 내원함. 항상 어지러움. 갑자기 그냥. 청력 변화 없음. 한쪽 얼굴 저림, 인생 최악의 두통, 심한 후두부 통증 동반. 구역·구토 동반. 과거력: 고지혈증, 뇌경색 병력, 고혈압."
+V144,"61F, 어지럼으로 내원. HPI: 몇 년째 longstanding 어지럼 호소. duration: hours. spontaneous onset, 유발 없이. 발작이 반복적으로 발생. HL 없음, Tin(-). 어지럼과 HA(+) 동반, photophobia 호소. N/V(-). 환자가 비교적 자세히 표현하며 호소하심. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 가족과 함께 내원하여 이렇게 호소함. 추가 문진에서 이러한 양상으로 답변하심. 환자분이 이렇게 말씀하시며 호소함."
+V145,"Vertigo, details unclear. No further info elicited. F/U planned for full Hx."
+V146,"46F. CC: dizziness. HPI: chronic >6mo duration. continuous, daily. multifactorial. chronic, daily. neuro(-). PMHx: unremarkable."
+V147,"44F. CC: dizziness. HPI: started 4 days ago. ongoing 24h. unprovoked. hearing OK. thunderclap HA, severe occipital pain. N/V(+). PMHx: A.fib, prior CVA, current smoker."
+V148,"58세 여성. 약 6주 전부터 어지럼 호소하여 내원함. 잠깐 잠깐씩. 누우려 할 때마다만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 잘 들린다고 함. 신경학적 증상은 없음. 과거력: 고혈압, 당뇨."
+V149,"41F, 어지럼으로 내원. HPI: 2 months ago onset 어지럼 호소. duration ~20 min. 특별한 trigger 없이. 발작이 반복적으로 발생. hearing 정상, 이명(-). 어지럼과 HA(+) 동반, phonophobia 동반, visual aura 선행. N/V(-). PMHx: 특이사항 없음. 환자가 비교적 자세히 표현하며 호소하심. 가족과 함께 내원하여 이렇게 호소함. 내원 당일 외래에서 이상과 같이 호소하심. 추가 문진에서 이러한 양상으로 답변하심. 오늘 외래 진료에서 위와 같은 양상이 확인됨."
+V150,어지럼 호소. 환자분이 자세한 양상은 표현 어려워하심. 가끔 그렇다는 정도. 추가 정보 부족.
+V151,44세 여성. 몇 주 전부터 어지럼 호소하여 내원함. 수초간만. 고개 돌릴 때만만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 이명 없음. 귀막힘 없음. 구역·구토 없음. 특이 기왕력 없음.
+V152,어지럼 호소. 환자분이 자세한 양상은 표현 어려워하심. 가끔 그렇다는 정도. 추가 정보 부족.
+V153,"75F. CC: dizziness. HPI: sudden onset yesterday. ~30 sec/episode. on head turn only. recurrent. hearing OK, tinn-, no aural fullness. neuro(-). PMHx: DM, HTN."
+V154,"74세 여성. 6개월 이상 어지럼 호소하여 내원함. 항상 어지러움. 자세 변화와 시각자극 모두에서이 있고, 자세 변화 시 더 악화됨. 매일 일정 정도 어지러움이 지속됨. 청력저하 없음. 구역·구토 없음. 과거력: 당뇨."
+V155,"71F, 어지럼으로 내원. HPI: 6 weeks 전부터 어지럼 호소. duration: hours. no specific trigger 발생. 발작이 반복적으로 발생. Lt HL 호소, Rt tinnitus 동반, Lt aural fullness 동반. N/V(-). PMHx: 특이사항 없음. 추가 문진에서 이러한 양상으로 답변하심. 가족과 함께 내원하여 이렇게 호소함. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 내원 당일 외래에서 이상과 같이 호소하심. 환자분이 이렇게 말씀하시며 호소함. 환자가 비교적 자세히 표현하며 호소하심."
+V156,"28F, 어지럼으로 내원. HPI: 어제 acute하게 어지럼 호소. 한 번에 30 seconds 정도. turning in bed 시 유발만 어지럼, 평소 정상. 발작이 반복적으로 발생. HL(-), Tin(-). 신경학적 증상 없음. N/V(-). PMHx: HLD, DM. 가족과 함께 내원하여 이렇게 호소함. 추가 문진에서 이러한 양상으로 답변하심."
+V157,"72F. CC: dizziness. HPI: ongoing for >1 year. duration: minutes. no clear trigger. recurrent. HL(-). HA(+), photophobia+, visual aura+. neuro(-). N/V(-). PMHx: unremarkable."
+V158,"47세 남성. 오늘 아침부터 어지럼 호소하여 내원함. 한 번에 1분 이내. 누우려 할 때마다만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 이명 없음. 귀막힘 없음. 구역·구토 없음. 과거력: 고혈압, 당뇨."
+V159,62세 여성. 약 6주 전부터 어지럼 호소하여 내원함. 30초 정도 지속. 고개 돌릴 때만만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 청력저하 없음. 귀에서 소리는 안 들림. 이충만감 없음. 특이 기왕력 없음.
+V160,33M. CC: dizziness. HPI: sudden onset yesterday. duration <1 min. positional only only. recurrent. no Tin. N/V(+). PMHx: DM.
+V161,68F. CC: dizziness. HPI: acute onset 3 days ago. duration <1 min. on head turn only. recurrent. hearing OK. N/V(-). PMHx: unremarkable.
+V162,"35F. CC: dizziness. HPI: ongoing for >1 year. ~5 hours each. unprovoked, aggravated by position. recurrent. Rt-sided HL, tinnitus present, Full(+). N/V(+)."
+V163,"43F. CC: dizziness. HPI: sudden onset yesterday. persistent x3 days. spontaneous onset. no HL, Tin(-). neuro(-). N/V(-). PMHx: unremarkable."
+V164,"41M, 어지럼으로 내원. HPI: 1년 이상 chronic하게 어지럼 호소. ~3 hr/episode 지속. no specific trigger 발생. 발작이 반복적으로 발생. Lt HL 호소, Lt 이명 동반. N/V(+) 동반. 환자가 비교적 자세히 표현하며 호소하심. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 내원 당일 외래에서 이상과 같이 호소하심."
+V165,"48M. CC: dizziness. HPI: sudden onset yesterday. persistent x3 days. no clear trigger. HL(-), no Tin. N/V(+). PMHx: DM."
+V166,"50F. CC: dizziness. HPI: acute onset 3 days ago. ~30 sec/episode. triggered by position change only. recurrent. HL(-), tinn-, EF-. PMHx: HTN."
+V167,"28F. CC: dizziness. HPI: 8 weeks duration so far. brief, seconds only. positional only only. recurrent. hearing OK, no Tin, Full(-). neuro(-). PMHx: HLD."
+V168,"54F, 어지럼으로 내원. HPI: 6 months 이상 지속 어지럼 호소. continuous, daily 지속. mixed positional + visual. 매일 어지럼 지속. hearing 정상. 신경학적 증상 없음. PMHx: 특이사항 없음. 내원 당일 외래에서 이상과 같이 호소하심. 추가 문진에서 이러한 양상으로 답변하심. 환자분이 이렇게 말씀하시며 호소함. 오늘 외래 진료에서 위와 같은 양상이 확인됨."
+V169,"47M, 어지럼으로 내원. HPI: 5 days ago 시작 어지럼 호소. duration < 1 min. turning in bed 시 유발만 어지럼, 평소 정상. 발작이 반복적으로 발생. hearing 정상. N/V(-). PMHx: 특이사항 없음. 내원 당일 외래에서 이상과 같이 호소하심. 환자가 비교적 자세히 표현하며 호소하심. 추가 문진에서 이러한 양상으로 답변하심."
+V170,"78F. CC: dizziness. HPI: onset 2 days ago, persistent. continuous, daily. no clear trigger. HL+. diplopia+, dysarthria+. N/V(+). PMHx: prior CVA, current smoker, HLD, A.fib."
+V171,CC: 어지럼. HPI: 가끔 어지럽다고 함. 양상 unclear. 청각 증상 미상. 오늘 외래 진료에서 위와 같은 양상이 확인됨.
+V172,"59M, 어지럼으로 내원. HPI: 2 days ago 갑자기 어지럼 호소. ongoing 24h. 특별한 trigger 없이. HL(-). dysarthria 동반, severe HA 동반, severe neck pain. PMHx: DM, HTN, smoker. 환자분이 이렇게 말씀하시며 호소함. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 내원 당일 외래에서 이상과 같이 호소하심. 가족과 함께 내원하여 이렇게 호소함. 환자가 비교적 자세히 표현하며 호소하심. 추가 문진에서 이러한 양상으로 답변하심."
+V173,"48세 남성. 오래 전부터 어지럼 호소하여 내원함. 한 번 어지러우면 30분 정도. 특별한 이유 없이. 발작이 반복적으로 나타남. 청력저하 없음. 어지럼과 함께 두통 동반, 시각 aura 선행 동반. 신경학적 증상은 없음. 구역·구토 동반. 과거력: 고혈압."
+V174,"54F, 어지럼으로 내원. HPI: 2 days ago 갑자기 어지럼 호소. persistent 매일. spontaneous onset, 유발 없이. severe HA 동반, severe neck pain. PMHx: HLD, HTN. 환자가 비교적 자세히 표현하며 호소하심. 가족과 함께 내원하여 이렇게 호소함. 추가 문진에서 이러한 양상으로 답변하심. 내원 당일 외래에서 이상과 같이 호소하심. 환자분이 이렇게 말씀하시며 호소함. 오늘 외래 진료에서 위와 같은 양상이 확인됨."
+V175,"76세 여성. 한 달 전부터 어지럼 호소하여 내원함. 한 번에 3시간 정도 지속. 쉬다가도이 있고, 자세 변화 시 더 악화됨. 발작이 반복적으로 나타남. 청력 변화 없음. 이명 없음. 어지럼과 함께 두통 동반 동반. 신경학적 증상은 없음. 구역·구토 동반. 과거력: 당뇨."
+V176,"48M, 어지럼으로 내원. HPI: 1년 이상 chronic하게 어지럼 호소. 한 번에 30 min 지속. spontaneous onset, 유발 없이. 발작이 반복적으로 발생. Lt HL 호소, Tin(+) 호소, fullness 동반. 신경학적 증상 없음. N/V(-). 추가 문진에서 이러한 양상으로 답변하심. 환자가 비교적 자세히 표현하며 호소하심."
+V177,"66M. CC: dizziness. HPI: chronic >6mo duration. duration: hours. spontaneous onset. recurrent. HL+, ringing+. N/V(+). PMHx: DM, HTN."
+V178,"37M, 어지럼으로 내원. HPI: 6 months 이상 지속 어지럼 호소. persistent 매일. 마트 등 visual stim 시. 매일 어지럼 지속. HL 없음. 환자가 비교적 자세히 표현하며 호소하심. 추가 문진에서 이러한 양상으로 답변하심."
+V179,"34M. CC: dizziness. HPI: started 4 days ago. continuous, daily. unprovoked. tinn-. neuro(-). N/V(-). PMHx: HTN."
+V180,"44M. CC: dizziness. HPI: subacute onset, 6 weeks ago. ~30 min/episode. unprovoked. recurrent. Lt HL(+), Tin(+), Full(+). N/V(+)."
+V181,"58F, 어지럼으로 내원. HPI: 1년 이상 chronic하게 어지럼 호소. persistent 매일. crowded place 시 worse, 자세 변화 시 악화. 매일 어지럼 지속. hearing 정상, Tin 없음. 신경학적 증상 없음. N/V(-). 추가 문진에서 이러한 양상으로 답변하심. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 가족과 함께 내원하여 이렇게 호소함."
+V182,48세 남성. 어제부터 어지럼 호소하여 내원함. 잠깐 잠깐씩. 고개 돌릴 때만만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 청력 변화 없음. 이명 없음. 귀막힘 없음. 신경학적 증상은 없음. 구역·구토 없음.
+V183,"38M, 어지럼으로 내원. HPI: 2 months ago onset 어지럼 호소. duration < 1 min. position change 시 발생만 어지럼, 평소 정상. 발작이 반복적으로 발생. HL 없음, 이명(-). 신경학적 증상 없음. PMHx: 특이사항 없음. 환자가 비교적 자세히 표현하며 호소하심. 환자분이 이렇게 말씀하시며 호소함. 가족과 함께 내원하여 이렇게 호소함."
+V184,67세 남성. 어제부터 어지럼 호소하여 내원함. 잠깐 잠깐씩. 고개 돌릴 때만만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 잘 들린다고 함. 귀에서 소리는 안 들림. 구역·구토 없음. 특이 기왕력 없음.
+V185,55세 남성. 3일 전부터 어지럼 호소하여 내원함. 항상 어지러움. 특별한 이유 없이. 청력저하 없음. 구역·구토 동반. 과거력: 고혈압.
+V186,58세 남성. 어제부터 어지럼 호소하여 내원함. 30초 정도 지속. 누웠다 일어날 때만 어지럽고 평소엔 멀쩡함. 발작이 반복적으로 나타남. 이명 없음. 귀막힘 없음. 과거력: 고지혈증.
+V187,"39세 남성. 1년 전부터 어지럼 호소하여 내원함. 계속해서 지속. 운전할 때, TV 볼 때. 매일 일정 정도 어지러움이 지속됨. 신경학적 증상은 없음. 특이 기왕력 없음."
+V188,"43F, 어지럼으로 내원. HPI: 1년 이상 chronic하게 어지럼 호소. ~3 hr/episode 지속. spontaneous onset, 유발 없이. 발작이 반복적으로 발생. Rt HL 동반, 이명(+) 좌측, Lt aural fullness 동반. 신경학적 증상 없음. N/V(+) 동반. PMHx: smoker, HTN. 환자분이 이렇게 말씀하시며 호소함. 가족과 함께 내원하여 이렇게 호소함. 추가 문진에서 이러한 양상으로 답변하심. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 내원 당일 외래에서 이상과 같이 호소하심."
+V189,"42M. CC: dizziness. HPI: onset 2 days ago, persistent. duration <1 min. positional only only. recurrent. Tin(-), EF-. N/V(-). PMHx: HTN."
+V190,"68M. CC: dizziness. HPI: onset 2 days ago, persistent. duration <1 min. triggered by position change only. recurrent. HL(-), EF-. N/V(-)."
+V191,"45M. CC: dizziness. HPI: subacute onset, 6 weeks ago. ~30 sec/episode. positional only only. recurrent. HL(-), tinn-. N/V(-). PMHx: HTN, HLD."
+V192,"38세 여성. 수년 전부터 어지럼 호소하여 내원함. 약 20분 정도 지속. 특별한 이유 없이. 발작이 반복적으로 나타남. 청력 변화 없음. 어지럼과 함께 두통 동반, 광공포증 호소, 시각 aura 선행 동반. 신경학적 증상은 없음. 구역·구토 동반. 과거력: 고혈압."
+V193,"48M, 어지럼으로 내원. HPI: 어제 acute하게 어지럼 호소. duration < 1 min. position change 시 발생만 어지럼, 평소 정상. 발작이 반복적으로 발생. 청력저하 부인, fullness 부인. N/V(-). PMHx: 특이사항 없음. 내원 당일 외래에서 이상과 같이 호소하심. 가족과 함께 내원하여 이렇게 호소함."
+V194,"40F. CC: dizziness. HPI: 8 weeks duration so far. brief, seconds only. positional only only. recurrent. no HL, no Tin. neuro(-). N/V(+). PMHx: HLD."
+V195,"46F, 어지럼으로 내원. HPI: 5 days ago 시작 어지럼 호소. duration < 1 min. position change 시 발생만 어지럼, 평소 정상. 발작이 반복적으로 발생. HL 없음. 신경학적 증상 없음. 환자분이 이렇게 말씀하시며 호소함. 가족과 함께 내원하여 이렇게 호소함."
+V196,"69F, 어지럼으로 내원. HPI: 2 months ago onset 어지럼 호소. duration < 1 min. turning in bed 시 유발만 어지럼, 평소 정상. 발작이 반복적으로 발생. HL(-), 이명(-), EF 없음. N/V(-). 오늘 외래 진료에서 위와 같은 양상이 확인됨. 환자분이 이렇게 말씀하시며 호소함. 환자가 비교적 자세히 표현하며 호소하심."
+V197,"66M, 어지럼으로 내원. HPI: 3 days ago 어제부터 어지럼 호소. continuous, daily 지속. no specific trigger 발생. severe HA 동반, severe neck pain. N/V(+) 동반. PMHx: A.fib, HTN, HLD. 오늘 외래 진료에서 위와 같은 양상이 확인됨. 환자가 비교적 자세히 표현하며 호소하심. 추가 문진에서 이러한 양상으로 답변하심. 가족과 함께 내원하여 이렇게 호소함. 환자분이 이렇게 말씀하시며 호소함. 내원 당일 외래에서 이상과 같이 호소하심."
+V198,"62M. CC: dizziness. HPI: sudden onset yesterday. persistent every day. unprovoked. HL(-). thunderclap HA, severe occipital pain. N/V(+). PMHx: prior CVA, A.fib, current smoker, HTN."
+V199,"52세 여성. 약 6주 전부터 어지럼 호소하여 내원함. 5~10분 어지럼 발작. 갑자기 그냥. 발작이 반복적으로 나타남. 청력 변화 없음. 귀에서 소리는 안 들림. 어지럼과 함께 광공포증 호소, 음공포증 동반. 구역·구토 동반. 과거력: 당뇨."
+V200,"72F. CC: dizziness. HPI: started 4 days ago. ongoing 24h. spontaneous onset. thunderclap HA, severe occipital pain. PMHx: A.fib, prior CVA, HTN, current smoker."
