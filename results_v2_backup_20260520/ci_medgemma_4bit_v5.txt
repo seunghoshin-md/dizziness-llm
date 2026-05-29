@@ -1,0 +1,24 @@
+================================================================================
+Bootstrap 95% CI (1000 iterations, seed=20260423)
+Predictions: results/pred_medgemma_4bit_v5_full.jsonl
+Aligned cases: 200
+Model: medgemma_4bit_v5
+================================================================================
+Slot                             Estimate                 95% CI
+--------------------------------------------------------------------------------
+onset                               0.820         [0.765, 0.870]
+onset_precision                     0.460         [0.385, 0.530]
+duration_per_episode                0.885         [0.840, 0.925]
+pattern                             0.905         [0.865, 0.945]
+trigger                             0.895         [0.850, 0.940]
+positional_provocation              0.950         [0.920, 0.980]
+auditory_hearing_loss               0.880         [0.835, 0.925]
+auditory_tinnitus                   0.630         [0.565, 0.695]
+auditory_fullness                   0.805         [0.750, 0.855]
+migraine_features                   0.790         [0.701, 0.861]
+neuro_red_flags                     0.706         [0.560, 0.816]
+nausea_vomiting                     0.915         [0.870, 0.950]
+vascular_rf                         0.772         [0.706, 0.839]
+syndrome_category                   0.885         [0.835, 0.930] ★
+macro                               0.807         [0.788, 0.825] ★★
+================================================================================

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite the following."
+title: "Structured Information Extraction From Korean ENT Dizziness Notes: A Synthetic Benchmark of Open-Source Large Language Models"
+authors:
+  - family-names: "Lee"
+    given-names: "Ho Yun"
+    orcid: "https://orcid.org/0000-0001-9960-5648"
+  - family-names: "Byun"
+    given-names: "Sung Wan"
+    orcid: "https://orcid.org/0000-0002-9590-3477"
+  - family-names: "Shin"
+    given-names: "Seung-Ho"
+    orcid: "https://orcid.org/0000-0001-8093-2673"
+repository-code: "https://github.com/seunghoshin/dizziness-llm"
+license: MIT
+version: "1.0.0"
+date-released: "2026-05-29"
+doi: "10.5281/zenodo.XXXXXXX"   # replace with the Zenodo DOI after release
+keywords:
+  - large language models
+  - clinical information extraction
+  - Korean clinical NLP
+  - code-mixed text
+  - dizziness
+  - vestibular syndromes
+  - quantization
+  - prompt engineering

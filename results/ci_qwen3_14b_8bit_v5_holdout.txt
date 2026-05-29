@@ -1,0 +1,25 @@
+================================================================================
+Bootstrap 95% CI (1000 iterations, seed=20260423)
+Scoring rule (v2): missing predictions counted as wrong
+Predictions: results/pred_qwen3_14b_8bit_v5_holdout.jsonl
+Aligned cases: 200
+Model: qwen3_14b_8bit_v5_holdout
+================================================================================
+Slot                             Estimate                 95% CI
+--------------------------------------------------------------------------------
+onset                               0.960         [0.930, 0.985]
+onset_precision                     0.485         [0.415, 0.555]
+duration_per_episode                0.795         [0.740, 0.850]
+pattern                             0.980         [0.955, 0.995]
+trigger                             0.915         [0.875, 0.950]
+positional_provocation              0.965         [0.940, 0.985]
+auditory_hearing_loss               0.905         [0.865, 0.945]
+auditory_tinnitus                   0.920         [0.880, 0.955]
+auditory_fullness                   0.950         [0.920, 0.975]
+migraine_features                   0.916         [0.855, 0.965]
+neuro_red_flags                     0.771         [0.690, 0.851]
+nausea_vomiting                     1.000         [1.000, 1.000]
+vascular_rf                         0.983         [0.962, 1.000]
+syndrome_category                   0.980         [0.955, 0.995] ★
+macro                               0.895         [0.884, 0.905] ★★
+================================================================================

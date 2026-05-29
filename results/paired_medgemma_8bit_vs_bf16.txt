@@ -1,0 +1,23 @@
+==========================================================================================
+Paired Bootstrap Difference: MedGemma 8-bit − MedGemma bf16
+n=200, 1000 iterations, seed=20260423
+==========================================================================================
+Slot                              Δ (A − B)                 95% CI     P(A > B)  Verdict
+------------------------------------------------------------------------------------------
+onset                                +0.000       [+0.000, +0.000]       0.000    inconclusive
+onset_precision                      -0.005       [-0.020, +0.010]       0.188    inconclusive
+duration_per_episode                 +0.005       [+0.000, +0.015]       0.644    inconclusive
+pattern                              +0.000       [+0.000, +0.000]       0.000    inconclusive
+trigger                              +0.000       [-0.015, +0.015]       0.365    inconclusive
+positional_provocation               +0.000       [+0.000, +0.000]       0.000    inconclusive
+auditory_hearing_loss                +0.000       [+0.000, +0.000]       0.000    inconclusive
+auditory_tinnitus                    +0.005       [+0.000, +0.015]       0.633    inconclusive
+auditory_fullness                    +0.005       [-0.010, +0.025]       0.608    inconclusive
+migraine_features                    +0.004       [-0.028, +0.040]       0.565    inconclusive
+neuro_red_flags                      -0.022       [-0.060, +0.009]       0.045    inconclusive
+nausea_vomiting                      +0.000       [+0.000, +0.000]       0.000    inconclusive
+vascular_rf                          +0.001       [+0.000, +0.004]       0.611    inconclusive
+syndrome_category                    +0.000       [+0.000, +0.000]       0.000    inconclusive
+macro                                -0.000       [-0.006, +0.005]       0.434    inconclusive
+==========================================================================================
+Verdict legend: ★ = 95% paired bootstrap CI does not cross zero

@@ -1,0 +1,8 @@
+Continuous CMB trend - Spearman correlation
+
+Model                        rho_macro      rho_syn
+MedGemma 4B 4-bit               +0.050       -0.084
+MedGemma 4B 8-bit               +0.025       -0.064
+Gemma 3 12B 8-bit               +0.053       -0.045
+Qwen 3 14B 8-bit                -0.049       -0.067
+Llama 3.3 70B 4-bit             +0.083       -0.085

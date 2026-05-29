@@ -1,0 +1,1 @@
+MedGemma 4B bf16  rho_macro=+nan  rho_syn=+nan

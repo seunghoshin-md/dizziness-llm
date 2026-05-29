@@ -1,0 +1,7 @@
+configuration,inference_time_sec,macro_score,syndrome_accuracy,peak_gpu_memory_gb,color_hex
+MedGemma 4B 4-bit,1.31,0.808,0.885,2.44,#ffb37a
+MedGemma 4B 8-bit,2.20,0.843,0.975,4.56,#ff7f0e
+MedGemma 4B bf16,3.21,0.844,0.975,8.52,#ff5500
+Gemma 3 12B 8-bit,8.08,0.894,0.930,12.76,#999999
+Qwen 3 14B 8-bit,8.20,0.895,0.980,14.68,#1f77b4
+Llama 3.3 70B 4-bit,27.35,0.850,0.980,37.10,#444444

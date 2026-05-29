@@ -1,0 +1,25 @@
+================================================================================
+Bootstrap 95% CI (1000 iterations, seed=20260423)
+Scoring rule (v2): missing predictions counted as wrong
+Predictions: results/pred_llama33_70b_4bit_v5_holdout.jsonl
+Aligned cases: 200
+Model: llama33_70b_4bit_v5_holdout
+================================================================================
+Slot                             Estimate                 95% CI
+--------------------------------------------------------------------------------
+onset                               0.920         [0.880, 0.955]
+onset_precision                     0.510         [0.440, 0.585]
+duration_per_episode                0.750         [0.690, 0.810]
+pattern                             0.940         [0.905, 0.970]
+trigger                             0.845         [0.795, 0.890]
+positional_provocation              0.955         [0.925, 0.980]
+auditory_hearing_loss               0.830         [0.780, 0.880]
+auditory_tinnitus                   0.890         [0.840, 0.935]
+auditory_fullness                   0.885         [0.835, 0.930]
+migraine_features                   0.880         [0.808, 0.939]
+neuro_red_flags                     0.885         [0.750, 0.987]
+nausea_vomiting                     0.860         [0.810, 0.905]
+vascular_rf                         0.764         [0.700, 0.830]
+syndrome_category                   0.980         [0.960, 0.995] ★
+macro                               0.850         [0.829, 0.869] ★★
+================================================================================

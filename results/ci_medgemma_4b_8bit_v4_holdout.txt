@@ -1,0 +1,25 @@
+================================================================================
+Bootstrap 95% CI (1000 iterations, seed=20260423)
+Scoring rule (v2): missing predictions counted as wrong
+Predictions: results/pred_medgemma_4b_8bit_v4_holdout.jsonl
+Aligned cases: 200
+Model: medgemma_4b_8bit_v4_holdout
+================================================================================
+Slot                             Estimate                 95% CI
+--------------------------------------------------------------------------------
+onset                               0.860         [0.810, 0.905]
+onset_precision                     0.430         [0.360, 0.500]
+duration_per_episode                0.855         [0.805, 0.905]
+pattern                             0.885         [0.840, 0.925]
+trigger                             0.835         [0.780, 0.880]
+positional_provocation              0.960         [0.930, 0.985]
+auditory_hearing_loss               0.850         [0.805, 0.895]
+auditory_tinnitus                   0.635         [0.565, 0.700]
+auditory_fullness                   0.835         [0.785, 0.885]
+migraine_features                   0.889         [0.803, 0.951]
+neuro_red_flags                     0.827         [0.764, 0.885]
+nausea_vomiting                     0.935         [0.900, 0.965]
+vascular_rf                         0.877         [0.813, 0.932]
+syndrome_category                   0.705         [0.645, 0.765] ★
+macro                               0.813         [0.796, 0.829] ★★
+================================================================================

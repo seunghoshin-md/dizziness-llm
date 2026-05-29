@@ -1,0 +1,25 @@
+================================================================================
+Bootstrap 95% CI (1000 iterations, seed=20260423)
+Scoring rule (v2): missing predictions counted as wrong
+Predictions: results/pred_gemma3_12b_8bit_v5_holdout.jsonl
+Aligned cases: 200
+Model: gemma3_12b_8bit_v5_holdout
+================================================================================
+Slot                             Estimate                 95% CI
+--------------------------------------------------------------------------------
+onset                               0.980         [0.960, 0.995]
+onset_precision                     0.490         [0.420, 0.565]
+duration_per_episode                0.780         [0.720, 0.835]
+pattern                             0.930         [0.890, 0.965]
+trigger                             0.920         [0.880, 0.955]
+positional_provocation              0.965         [0.940, 0.985]
+auditory_hearing_loss               0.820         [0.765, 0.870]
+auditory_tinnitus                   0.965         [0.935, 0.990]
+auditory_fullness                   0.865         [0.815, 0.910]
+migraine_features                   0.902         [0.828, 0.958]
+neuro_red_flags                     1.000         [1.000, 1.000]
+nausea_vomiting                     1.000         [1.000, 1.000]
+vascular_rf                         0.964         [0.935, 0.991]
+syndrome_category                   0.930         [0.890, 0.965] ★
+macro                               0.894         [0.882, 0.905] ★★
+================================================================================

@@ -2,3 +2,9 @@
 models/
 *.jsonl
 .DS_Store
+
+# Real EMR data - never commit
+data/이비인후과*
+data/*.xlsx
+data/*deidentified*
+data/real_emr/

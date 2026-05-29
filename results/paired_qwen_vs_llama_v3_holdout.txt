@@ -1,0 +1,23 @@
+==========================================================================================
+Paired Bootstrap Difference (v2 strict denominator): Qwen 3 14B 8-bit − Llama 3.3 70B 4-bit
+n=200, 1000 iterations, seed=20260423
+==========================================================================================
+Slot                              Δ (A − B)                 95% CI     P(A > B)  Verdict
+------------------------------------------------------------------------------------------
+onset                                +0.040       [+0.000, +0.080]       0.969    inconclusive
+onset_precision                      -0.025       [-0.070, +0.020]       0.115    inconclusive
+duration_per_episode                 +0.045       [+0.000, +0.090]       0.966    inconclusive
+pattern                              +0.040       [+0.015, +0.075]       0.997  ★ A better (CI > 0)
+trigger                              +0.070       [+0.025, +0.120]       0.999  ★ A better (CI > 0)
+positional_provocation               +0.010       [+0.000, +0.025]       0.856    inconclusive
+auditory_hearing_loss                +0.075       [+0.040, +0.120]       1.000  ★ A better (CI > 0)
+auditory_tinnitus                    +0.030       [-0.025, +0.085]       0.829    inconclusive
+auditory_fullness                    +0.065       [+0.010, +0.115]       0.985  ★ A better (CI > 0)
+migraine_features                    +0.036       [-0.012, +0.093]       0.927    inconclusive
+neuro_red_flags                      -0.114       [-0.243, +0.018]       0.040    inconclusive
+nausea_vomiting                      +0.140       [+0.095, +0.190]       1.000  ★ A better (CI > 0)
+vascular_rf                          +0.219       [+0.153, +0.286]       1.000  ★ A better (CI > 0)
+syndrome_category                    +0.000       [-0.025, +0.025]       0.433    inconclusive
+macro                                +0.045       [+0.026, +0.064]       1.000  ★ A better (CI > 0)
+==========================================================================================
+Verdict legend: ★ = 95% paired bootstrap CI does not cross zero

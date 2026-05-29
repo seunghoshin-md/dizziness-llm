@@ -1,0 +1,62 @@
+===========================================================================
+Evaluation Report (v2 — strict denominator)
+===========================================================================
+Predictions: results/pred_medgemma_4b_8bit_v5_holdout.jsonl
+Gold:        data/synthetic_v3_holdout_gold.jsonl
+Aligned cases: 200
+Scoring rule: missing or unparseable predictions counted as wrong
+
+Parse errors: 0/200 (0.0%)
+Missing syndrome_category in predicted: 0/200
+
+===========================================================================
+Per-slot Performance
+===========================================================================
+  Slot                         Type           Accuracy    Correct/Total
+  ----------------------------------------------------------------------
+  onset                        enum            0.820    164/200  
+  onset_precision              enum            0.465     93/200  
+  duration_per_episode         enum            0.935    187/200  
+  pattern                      enum            0.980    196/200  
+  trigger                      enum            0.860    172/200  
+  positional_provocation       enum            0.965    193/200  
+  auditory_hearing_loss        tristate        0.835    167/200  
+  auditory_tinnitus            tristate        0.695    139/200  
+  auditory_fullness            tristate        0.850    170/200  
+  migraine_features            list       F1=0.847      P=0.750 R=0.973
+  neuro_red_flags              list       F1=0.762      P=0.627 R=0.970
+  nausea_vomiting              tristate        0.940    188/200  
+  vascular_rf                  list       F1=0.879      P=0.870 R=0.887
+  syndrome_category            enum            0.975    195/200  
+  ----------------------------------------------------------------------
+  MACRO score (mean)                           0.843
+
+===========================================================================
+Syndrome Category Confusion Matrix
+===========================================================================
+  Gold \ Pred       t-EVS       s-EVS       t-AVS       s-AVS         CVS  unclassifi
+  -----------------------------------------------------------------------------------
+  t-EVS                 60           0           0           0           0           0
+  s-EVS                  0          58           0           0           2           0
+  t-AVS                  0           0           0           0           0           0
+  s-AVS                  0           0           0          42           3           0
+  CVS                    0           0           0           0          25           0
+  unclassifiab           0           0           0           0           0          10
+
+===========================================================================
+Performance by Code-Mix Burden (CMB) Stratum
+===========================================================================
+  CMB = Low      (n=68):  Macro=0.816, Syndrome acc=0.956
+  CMB = Medium   (n=61):  Macro=0.853, Syndrome acc=1.000
+  CMB = High     (n=71):  Macro=0.863, Syndrome acc=0.972
+
+===========================================================================
+Per-Syndrome Recall (Gold-stratified)
+===========================================================================
+  t-EVS                (n= 60):  Macro=0.683, Syndrome correct=1.000  (60/60)
+  s-EVS                (n= 60):  Macro=0.826, Syndrome correct=0.967  (58/60)
+  s-AVS                (n= 45):  Macro=0.797, Syndrome correct=0.933  (42/45)
+  CVS                  (n= 25):  Macro=0.734, Syndrome correct=1.000  (25/25)
+  unclassifiable       (n= 10):  Macro=0.700, Syndrome correct=1.000  (10/10)
+
+===========================================================================
