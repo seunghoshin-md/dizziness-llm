@@ -13,78 +13,75 @@ notes, using a programmatically generated synthetic dataset stratified by code-m
 We constructed a 200-case synthetic dataset emulating Korean ENT dizziness notes (code-mixed
 Korean–English), developed and froze a v5 system prompt on a prompt-development cohort (v2),
 and evaluated six model–quantization configurations on a held-out test set (v3) using a
-14-slot codebook anchored to the TiTrATE framework and the GRACE-3 guideline.
-
-Configurations evaluated:
+14-slot codebook anchored to the TiTrATE framework and the GRACE-3 guideline. All inference
+was performed locally on Apple Silicon using the MLX framework; no external APIs were used.
 
 | Configuration | Parameters | Quantization | Specialization |
 |---|---|---|---|
-| MedGemma 1.5 4B | 4B | 4-bit | Medical |
-| MedGemma 1.5 4B | 4B | 8-bit | Medical |
-| MedGemma 1.5 4B | 4B | bfloat16 | Medical |
+| MedGemma 1.5 4B | 4B | 4-bit / 8-bit / bfloat16 | Medical |
 | Gemma 3 12B | 12B | 8-bit | General-purpose |
 | Qwen 3 14B | 14B | 8-bit | General-purpose (multilingual) |
 | Llama 3.3 70B | 70B | 4-bit | General-purpose |
-
-All inference was performed locally on Apple Silicon using the MLX framework; no external
-APIs were used.
 
 ## Repository structure
 
 ```
 dizziness-llm/
 ├── README.md
-├── LICENSE                  # MIT (code)
-├── LICENSE-DATA             # CC BY 4.0 (synthetic data)
+├── LICENSE                # MIT (code)
+├── LICENSE-DATA           # CC BY 4.0 (synthetic data, codebook)
 ├── CITATION.cff
-├── .gitignore
+├── codebook_v1.md         # 14-slot schema + syndromic taxonomy + decision tree
 ├── data/
-│   ├── synthetic_v2.jsonl   # v2 prompt-development cohort (n=200, seed=20260423)
-│   ├── synthetic_v3.jsonl   # v3 held-out test set (n=200, seed=20260424)
-│   └── gold_labels/         # deterministic gold labels (v2, v3)
-├── codebook/
-│   └── codebook_v1.md       # 14-slot schema + syndromic taxonomy
-├── prompts/
-│   ├── system_prompt_v5.txt # frozen v5 system prompt (used for all primary analyses)
-│   ├── prompt_v4_onset_first.txt
-│   └── prompt_v5_noAP.txt   # v5 without anti-pattern catalogue (ablation)
-├── src/
-│   ├── generate_synthetic_v2.py  # deterministic note + gold-label generator
-│   ├── validate_labels.py        # schema/semantic consistency validation
-│   ├── infer.py                  # MLX inference (SYSTEM_PROMPT lives here)
-│   ├── evaluate.py               # strict-denominator scoring + macro/F1
-│   └── bootstrap.py              # 1,000-iteration percentile + paired bootstrap
-├── results/
-│   ├── per_configuration/        # per-config evaluation reports
-│   └── supplementary_s1_full_ci.csv
-└── figures/
-    └── ...                       # figure-generation scripts (optional)
+│   ├── generate_synthetic_v2.py        # deterministic note + gold-label generator
+│   ├── synthetic_v2_input.csv          # v2 prompt-development cohort (n=200, seed=20260423)
+│   ├── synthetic_v2_gold.csv
+│   ├── synthetic_v3_holdout_input.csv  # v3 held-out test set (n=200, seed=20260424)
+│   └── synthetic_v3_holdout_gold.csv
+├── code/
+│   ├── generate_synthetic_v3_holdout.py
+│   ├── infer.py            # MLX inference; v5 SYSTEM_PROMPT lives here
+│   ├── infer_v4.py         # onset-first ablation prompt (v4)
+│   ├── infer_v5_noAP.py    # anti-pattern-removed ablation prompt (v5-noAP)
+│   ├── evaluate.py         # strict-denominator scoring + macro/F1
+│   ├── bootstrap_ci.py     # 1,000-iteration percentile bootstrap
+│   ├── paired_bootstrap.py # paired bootstrap comparisons
+│   ├── macro_sensitivity_v3.py, syndrome_balanced.py, measure_memory.py
+│   └── plot_*_v3.py        # figure-generation scripts
+├── figures/
+│   ├── figure{1..5}*_v3.{png,pdf}      # main figures
+│   ├── figure_s5_*, figure_s6_*        # supplementary figures
+│   └── scripts/            # standalone copies of figure-generation scripts
+└── results/
+    ├── eval_*_v5_holdout_report.txt        # per-configuration evaluation reports (v3)
+    ├── ci_*_v5_holdout.txt                 # bootstrap CIs (v3)
+    ├── paired_*_v3_holdout.txt             # paired bootstrap comparisons (v3)
+    ├── supplementary_s1_full_ci.csv        # Supplementary Table S1 (per-slot CIs, v2 cohort)
+    └── ...
 ```
+
+> Files without the `holdout`/`v3` suffix correspond to the v2 prompt-development cohort and
+> are retained for transparency; all **primary analyses** in the manuscript use the v3 held-out
+> files (suffixed `_holdout` / `_v3`).
 
 ## Reproducing the benchmark
 
 ```bash
-# 1. Environment
 python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt   # mlx, mlx-lm, numpy, scipy, etc.
+pip install -r requirements.txt   # mlx, mlx-lm, numpy, scipy, pandas, matplotlib
 
-# 2. Regenerate the synthetic datasets (deterministic)
-python src/generate_synthetic_v2.py --seed 20260423 --out data/synthetic_v2.jsonl
-python src/generate_synthetic_v2.py --seed 20260424 --out data/synthetic_v3.jsonl
+# Regenerate the synthetic datasets (deterministic)
+python data/generate_synthetic_v2.py                 # v2 cohort (seed 20260423)
+python code/generate_synthetic_v3_holdout.py         # v3 held-out (seed 20260424)
 
-# 3. Run inference for a given configuration
-python src/infer.py --model mlx-community/medgemma-1.5-4b-it-8bit \
-                    --data data/synthetic_v3.jsonl --out results/medgemma_4b_8bit.jsonl
-
-# 4. Score and bootstrap
-python src/evaluate.py --pred results/medgemma_4b_8bit.jsonl --gold data/gold_labels/v3
-python src/bootstrap.py --pred results/medgemma_4b_8bit.jsonl --gold data/gold_labels/v3
+# Inference (example), scoring, and bootstrap
+python code/infer.py --model mlx-community/medgemma-1.5-4b-it-8bit --data data/synthetic_v3_holdout_input.csv
+python code/evaluate.py
+python code/bootstrap_ci.py
+python code/paired_bootstrap.py
 ```
 
-## Pinned model revisions
-
-All six configurations were obtained from the `mlx-community` organization on Hugging Face.
-Exact 12-character commit hashes used to pin model revisions:
+## Pinned model revisions (mlx-community on Hugging Face)
 
 | Configuration | Hugging Face identifier | Revision |
 |---|---|---|
@@ -97,14 +94,12 @@ Exact 12-character commit hashes used to pin model revisions:
 
 ## License
 
-- **Code** (`src/`, `figures/`): MIT License (see `LICENSE`).
-- **Synthetic data, codebook, prompts** (`data/`, `codebook/`, `prompts/`): Creative Commons
-  Attribution 4.0 International (CC BY 4.0) (see `LICENSE-DATA`).
+- **Code** (`code/`, `figures/`): MIT License (see `LICENSE`).
+- **Synthetic data and codebook** (`data/`, `codebook_v1.md`): CC BY 4.0 (see `LICENSE-DATA`).
 
 ## Citation
 
-If you use this dataset or code, please cite the manuscript and this repository. See
-`CITATION.cff` for machine-readable metadata.
+See `CITATION.cff`. Please cite the manuscript and this repository.
 
 ## Funding
 
