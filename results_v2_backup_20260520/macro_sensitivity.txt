@@ -1,9 +1,0 @@
-Macro definition sensitivity analysis
-
-Model                         A.Main   B.13prim   C.CatOnly   D.AllF1
-MedGemma 4B 4-bit              0.807      0.801       0.821     0.741
-MedGemma 4B 8-bit              0.832      0.820       0.851     0.766
-MedGemma 4B bf16               0.832      0.820       0.850     0.764
-Gemma 3 12B 8-bit              0.898      0.894       0.881     0.832
-Qwen 3 14B 8-bit               0.902      0.895       0.896     0.859
-Llama 3.3 70B 4-bit            0.873      0.864       0.871     0.820
