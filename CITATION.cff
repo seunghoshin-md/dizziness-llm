@@ -15,7 +15,7 @@ repository-code: "https://github.com/seunghoshin-md/dizziness-llm"
 license: MIT
 version: "1.0.0"
 date-released: "2026-05-29"
-doi: "10.5281/zenodo.XXXXXXX"   # replace with the Zenodo DOI after release
+doi: "10.5281/zenodo.20436990"
 keywords:
   - large language models
   - clinical information extraction
