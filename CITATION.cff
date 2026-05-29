@@ -11,7 +11,7 @@ authors:
   - family-names: "Shin"
     given-names: "Seung-Ho"
     orcid: "https://orcid.org/0000-0001-8093-2673"
-repository-code: "https://github.com/seunghoshin/dizziness-llm"
+repository-code: "https://github.com/seunghoshin-md/dizziness-llm"
 license: MIT
 version: "1.0.0"
 date-released: "2026-05-29"
